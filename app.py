@@ -8,8 +8,8 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "prashant_web_dev_secret_key_2026")
 
 DATA_FILE = "prashant_bookings_data.json"
-ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "admin")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "prashant123")
+ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "281604")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "prasanth281604")
 
 WEBSITE_PACKAGES = {
     "Starter / Offer Website (1-2 Pages)": 799,
